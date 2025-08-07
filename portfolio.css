@@ -1,0 +1,132 @@
+/* Reset and theme setup */
+:root {
+  --primary: #4a90e2;
+  --bg-light: #f9f9f9;
+  --bg-dark: #121212;
+  --text-light: #333;
+  --text-dark: #eee;
+  --card-bg-light: white;
+  --card-bg-dark: #1e1e1e;
+  --transition: all 0.4s ease;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--bg-light);
+  color: var(--text-light);
+  margin: 0;
+  transition: var(--transition);
+  line-height: 1.6;
+}
+
+.dark-mode {
+  background: var(--bg-dark);
+  color: var(--text-dark);
+}
+
+.dark-mode .card {
+  background-color: var(--card-bg-dark);
+}
+
+header {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: var(--primary);
+  color: white;
+}
+
+header button {
+  background: white;
+  color: var(--primary);
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  margin-top: 1rem;
+  border-radius: 6px;
+  transition: var(--transition);
+}
+
+header button:hover {
+  transform: scale(1.05);
+}
+
+/* Cards and Layout */
+main {
+  padding: 2rem 1rem;
+}
+
+.card-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+
+.card {
+  flex: 1 1 30%;
+  background: var(--card-bg-light);
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Project section */
+.projects h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.project-list {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.project-card {
+  flex: 1 1 250px;
+  text-decoration: none;
+  background: var(--card-bg-light);
+  padding: 1rem;
+  border-radius: 10px;
+  color: inherit;
+  transition: var(--transition);
+  border: 2px solid transparent;
+}
+
+.project-card:hover {
+  transform: scale(1.03);
+  border-color: var(--primary);
+  background-color: #eaf4ff;
+}
+
+/* Contact */
+.contact {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.download-btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background: var(--primary);
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #333;
+  color: white;
+  margin-top: 2rem;
+}
